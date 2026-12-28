@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T03:06:16.746425+00:00",
+  "lastUpdated": "2026-12-28T03:06:53.508967+00:00",
   "totalJobs": 1353,
   "sources": [
     "Anthropic",
@@ -10283,29 +10283,6 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8052685",
-      "company": "Samsara",
-      "position": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
-      "location": "Remote - Poland",
-      "locations": [
-        "Remote - Poland"
-      ],
-      "remote": true,
-      "salary": "",
-      "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8052685?gh_jid=8052685",
-      "postedAt": "2026-12-13T07:45:00-05:00",
-      "tags": [
-        "Claude Code",
-        "Cursor",
-        "GraphQL",
-        "MCP"
-      ],
-      "companyIcon": ""
-    },
-    {
       "id": "gr-spacex-8973113002",
       "company": "SpaceX",
       "position": "Site Reliability Engineer (Silicon Engineering)   ",
@@ -16802,19 +16779,19 @@
       "companyIcon": ""
     },
     {
-      "id": "gr-samsara-8359994",
+      "id": "gr-samsara-8359997",
       "company": "Samsara",
       "position": "Lead Design Engineer",
-      "location": "Remote - US",
+      "location": "Remote - Canada",
       "locations": [
-        "Remote - US"
+        "Remote - Canada"
       ],
       "remote": true,
       "salary": "",
       "description": "Who we are Samsara (NYSE: IOT) is the pioneer of the Connected Operations™ Cloud, which is a platform that enables organizations that depend on physical operations to harness Internet of Things (IoT) data to develop actionable insights and improve their operations. At Samsara, we are helping...",
-      "applyUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "applyUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "source": "Greenhouse",
-      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359994?gh_jid=8359994",
+      "sourceUrl": "https://www.samsara.com/company/careers/roles/8359997?gh_jid=8359997",
       "postedAt": "2026-12-02T10:47:46-05:00",
       "tags": [
         "Claude Code",
@@ -21104,6 +21081,30 @@
         "Kubernetes",
         "Cursor",
         "Copilot"
+      ],
+      "companyIcon": ""
+    },
+    {
+      "id": "le-compassx-f5d86967-d921-4e38-b62e-d9e0685e4ee6",
+      "company": "Compassx",
+      "position": "Forward Deployed Engineer (AI Solution Owner)",
+      "location": "Irvine, CA · Los Angeles, CA",
+      "locations": [
+        "Irvine, CA",
+        "Los Angeles, CA"
+      ],
+      "remote": true,
+      "salary": "",
+      "description": "CompassX is a boutique business and technology consulting firm. We help Fortune 500 and high-growth clients deliver their most strategic initiatives, from enterprise transformations to digital and data-driven projects. With over 15 years of proven results, we’ve expanded across industries including...",
+      "applyUrl": "https://jobs.lever.co/compassx/f5d86967-d921-4e38-b62e-d9e0685e4ee6",
+      "source": "Lever",
+      "sourceUrl": "https://jobs.lever.co/compassx/f5d86967-d921-4e38-b62e-d9e0685e4ee6",
+      "postedAt": "2026-11-18T17:34:14.251000+00:00",
+      "tags": [
+        "Claude Code",
+        "React",
+        "Python",
+        "Cursor"
       ],
       "companyIcon": ""
     },
